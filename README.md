@@ -168,6 +168,15 @@ Screenshots of scanned objects rendered in CloudCompare:
 
 ---
 
+## Authors & Contributors
+
+| Photo | Name | GitHub | Role |
+| :---: | :--- | :--- | :--- |
+| <img src="https://github.com/Govind-Sankar.png" width="56" alt="Govind-Sankar" /> | Govind Sankar | [@Govind-Sankar](https://github.com/Govind-Sankar) | Author |
+| <img src="https://github.com/Noel-Ann-Roy.png" width="56" alt="Noel-Ann-Roy" /> | Noel Ann Roy | [@Noel-Ann-Roy](https://github.com/Noel-Ann-Roy) | Co-author |
+
+---
+
 ## License
 
 This project is licensed under the [MIT License](LICENSE).
