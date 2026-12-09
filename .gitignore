@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+
+# Generated outputs in python/ working directory
+python/scan_xyz.csv
+python/cloud.ply
+python/mesh.ply
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
