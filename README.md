@@ -17,6 +17,7 @@ The Arduino scans an object layer-by-layer and streams `(z_index, angle_index, d
   - [2. Python Post-Processing](#2-python-post-processing)
   - [3. Calibration Parameters](#3-calibration-parameters)
 - [Sample Outputs](#sample-outputs)
+- [Authors & Contributors](#authors--contributors)
 - [License](#license)
 
 ---
