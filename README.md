@@ -97,8 +97,7 @@ The default pin definitions in [`arduino/3d_scanner/3d_scanner.ino`](arduino/3d_
 2. **Distance Capture:** At each angle, the Arduino pauses briefly (`SENSOR_SETTLE_TIME_MS = 50 ms`) to let vibrations settle, reads the VL53L0X distance in millimeters, and prints `z_index,angle_index,distance_mm` to Serial (`115200` baud).
 3. **Polar-to-Cartesian Conversion (`create_cloud.py`):**
    - Filters out invalid/out-of-range measurements (`distance_mm <= 0` or `distance_mm >= MAX_DISTANCE_MM`).
-   - Computes radial distance from the turntable center:
-     $$r = \text{SENSOR\_TO\_CENTER\_MM} - \text{distance\_mm}$$
+   - Computes radial distance from the turntable center: $`r = \text{SENSOR\_TO\_CENTER\_MM} - \text{distance\_mm}`$
    - Converts $(r, \theta, z)$ into $(x, y, z)$ and writes `scan_xyz.csv` and `cloud.ply`.
 4. **Surface Reconstruction (`create_mesh.py`):**
    - Organizes valid points on the `(z_index, angle_index)` grid.
